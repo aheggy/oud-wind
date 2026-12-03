@@ -1,0 +1,29 @@
+{
+  "extraKnownMarketplaces": {
+    "aheggy-agents": {
+      "source": {
+        "source": "github",
+        "repo": "aheggy/full-stack-projects-agent"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "full-stack-team@aheggy-agents": true
+  },
+  "permissions": {
+    "allow": [
+      "Bash(npm test:*)",
+      "Bash(npm run test:*)",
+      "Bash(npm run lint:*)",
+      "Bash(npm run build:*)",
+      "Bash(npx vitest:*)",
+      "Bash(npx prisma validate:*)",
+      "Bash(npx prisma format:*)",
+      "Bash(npx playwright test:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ]
+  }
+}
